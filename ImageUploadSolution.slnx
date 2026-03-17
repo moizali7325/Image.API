@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ImageUploadAPI/ImageUploadAPI.csproj" />
+  <Project Path="ImageUploadClient/ImageUploadClient.csproj" />
+</Solution>

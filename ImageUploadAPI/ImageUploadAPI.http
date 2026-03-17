@@ -1,0 +1,13 @@
+@ImageUploadAPI_HostAddress = http://localhost:5190
+
+#if (EnableOpenAPI)
+GET {{ImageUploadAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+#endif
+
+GET {{ImageUploadAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
